@@ -1,0 +1,135 @@
+=== testcase10/queries_phase2_10.json ===
+      8 approx_shortest_path
+     18 k_shortest_paths
+     19 k_shortest_paths_heuristic
+
+=== testcase11/queries_phase2_11.json ===
+     22 approx_shortest_path
+     40 k_shortest_paths
+     38 k_shortest_paths_heuristic
+
+=== testcase12/queries_phase2_12.json ===
+      2 approx_shortest_path
+      5 k_shortest_paths
+      5 k_shortest_paths_heuristic
+
+=== testcase13/queries_phase2_13.json ===
+   1005 approx_shortest_path
+   2030 k_shortest_paths
+   1965 k_shortest_paths_heuristic
+
+=== testcase14/queries_phase2_14.json ===
+     16 approx_shortest_path
+     34 k_shortest_paths
+     39 k_shortest_paths_heuristic
+
+=== testcase15/queries_phase2_15.json ===
+      1 approx_shortest_path
+      3 k_shortest_paths
+      3 k_shortest_paths_heuristic
+
+=== testcase1/queries_phase2_1.json ===
+      2 approx_shortest_path
+      3 k_shortest_paths
+      2 k_shortest_paths_heuristic
+
+=== testcase2/queries_phase2_2.json ===
+      5 approx_shortest_path
+     22 k_shortest_paths
+     16 k_shortest_paths_heuristic
+
+=== testcase3/queries_phase2_3.json ===
+     19 approx_shortest_path
+     42 k_shortest_paths
+     47 k_shortest_paths_heuristic
+
+=== testcase4/queries_phase2_4.json ===
+      3 approx_shortest_path
+      7 k_shortest_paths
+      5 k_shortest_paths_heuristic
+
+=== testcase5/queries_phase2_5.json ===
+     10 approx_shortest_path
+     23 k_shortest_paths
+     12 k_shortest_paths_heuristic
+
+=== testcase6/queries_phase2_6.json ===
+      2 approx_shortest_path
+      2 k_shortest_paths
+      2 k_shortest_paths_heuristic
+
+=== testcase7/queries_phase2_7.json ===
+      5 approx_shortest_path
+     15 k_shortest_paths
+     10 k_shortest_paths_heuristic
+
+=== testcase8/queries_phase2_8.json ===
+      2 approx_shortest_path
+      4 k_shortest_paths
+      3 k_shortest_paths_heuristic
+
+=== testcase9/queries_phase2_9.json ===
+      4 approx_shortest_path
+      8 k_shortest_paths
+     13 k_shortest_paths_heuristic
+
+
+=== outputs/testcase10_output.json ===
+Success: 32
+Failed : 13
+
+=== outputs/testcase11_output.json ===
+Success: 1
+Failed : 99
+
+=== outputs/testcase12_output.json ===
+Success: 8
+Failed : 4
+
+=== outputs/testcase13_output.json ===
+Success: 1726
+Failed : 3274
+
+=== outputs/testcase14_output.json ===
+Success: 48
+Failed : 41
+
+=== outputs/testcase15_output.json ===
+Success: 0
+Failed : 7
+
+=== outputs/testcase1_output.json ===
+Success: 6
+Failed : 1
+
+=== outputs/testcase2_output.json ===
+Success: 20
+Failed : 23
+
+=== outputs/testcase3_output.json ===
+Success: 11
+Failed : 97
+
+=== outputs/testcase4_output.json ===
+Success: 9
+Failed : 6
+
+=== outputs/testcase5_output.json ===
+Success: 32
+Failed : 13
+
+=== outputs/testcase6_output.json ===
+Success: 0
+Failed : 6
+
+=== outputs/testcase7_output.json ===
+Success: 0
+Failed : 30
+
+=== outputs/testcase8_output.json ===
+Success: 2
+Failed : 7
+
+=== outputs/testcase9_output.json ===
+Success: 12
+Failed : 13

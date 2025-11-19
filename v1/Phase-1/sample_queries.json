@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "id": "qset1"
+  },
+  "events": [
+    {
+      "id": 1,
+      "type": "remove_edge",
+      "edge_id": 1001
+    },
+    {
+      "id": 2,
+      "type": "modify_edge",
+      "edge_id": 1002,
+      "patch": {
+        "length": 200.0
+      }
+    },
+    {
+      "type": "shortest_path",
+      "id": 3,
+      "source": 0,
+      "target": 5,
+      "mode": "distance"
+    },
+    {
+      "type": "shortest_path",
+      "id": 4,
+      "source": 1,
+      "target": 6,
+      "mode": "time",
+      "constraints": {
+        "forbidden_nodes": [
+          3
+        ],
+        "forbidden_road_types": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "type": "knn",
+      "id": 5,
+      "poi": "restaurant",
+      "query_point": {
+        "lat": 19.07,
+        "lon": 72.87
+      },
+      "k": 3,
+      "metric": "euclidean"
+    },
+    {
+      "type": "knn",
+      "id": 6,
+      "poi": "hospital",
+      "query_point": {
+        "lat": 19.07,
+        "lon": 72.87
+      },
+      "k": 2,
+      "metric": "shortest_path"
+    }
+  ]
+}

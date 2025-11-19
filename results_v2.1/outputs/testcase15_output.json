@@ -1,0 +1,44 @@
+[
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 1,
+        "processing_time": 15,
+        "processing_time_ms": 0.007,
+        "success_rate": 0.0
+    },
+    {
+        "id": 3,
+        "processing_time": 4,
+        "success": false
+    },
+    {
+        "id": 6,
+        "processing_time": 3,
+        "success": false
+    },
+    {
+        "id": 8,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 11,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 14,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 15,
+        "processing_time": 1,
+        "success": false
+    }
+]

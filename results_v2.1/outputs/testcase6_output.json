@@ -1,0 +1,55 @@
+[
+    {
+        "id": 1,
+        "processing_time": 8,
+        "success": false
+    },
+    {
+        "id": 4,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 5,
+        "processing_time": 4,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 7,
+        "processing_time": 9,
+        "processing_time_ms": 0.004,
+        "success_rate": 0.0
+    },
+    {
+        "id": 10,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 13,
+        "processing_time": 17,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    }
+]

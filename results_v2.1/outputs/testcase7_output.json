@@ -1,0 +1,215 @@
+[
+    {
+        "id": 1,
+        "processing_time": 6,
+        "success": false
+    },
+    {
+        "id": 2,
+        "processing_time": 3,
+        "success": false
+    },
+    {
+        "id": 5,
+        "processing_time": 3,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 7,
+        "processing_time": 18,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    },
+    {
+        "id": 9,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 11,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 14,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 17,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 20,
+        "processing_time": 5,
+        "processing_time_ms": 0.002,
+        "success_rate": 0.0
+    },
+    {
+        "id": 21,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 24,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 25,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 27,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 30,
+        "processing_time": 9,
+        "processing_time_ms": 0.006,
+        "success_rate": 0.0
+    },
+    {
+        "id": 32,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 34,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 35,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 38,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 41,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 43,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 44,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 45,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 47,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 49,
+        "processing_time": 13,
+        "processing_time_ms": 0.009,
+        "success_rate": 0.0
+    },
+    {
+        "id": 51,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 53,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 55,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 58,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 59,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 60,
+        "processing_time": 15,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    }
+]

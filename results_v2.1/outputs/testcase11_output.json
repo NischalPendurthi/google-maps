@@ -1,0 +1,774 @@
+[
+    {
+        "id": 1,
+        "processing_time": 9,
+        "success": false
+    },
+    {
+        "id": 2,
+        "processing_time": 6,
+        "success": false
+    },
+    {
+        "id": 5,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 7,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 8,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 9,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 12,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 13,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 16,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 17,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 19,
+        "processing_time": 24,
+        "processing_time_ms": 0.015,
+        "success_rate": 0.0
+    },
+    {
+        "id": 21,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 22,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 23,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 26,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 28,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 31,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 34,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 37,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 40,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 43,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 46,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "id": 49,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 50,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 52,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 53,
+        "processing_time": 9,
+        "processing_time_ms": 0.003,
+        "success_rate": 0.0
+    },
+    {
+        "id": 55,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 57,
+        "processing_time": 15,
+        "processing_time_ms": 0.011,
+        "success_rate": 0.0
+    },
+    {
+        "id": 59,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 62,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 64,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 66,
+        "processing_time": 8,
+        "processing_time_ms": 0.005,
+        "success_rate": 0.0
+    },
+    {
+        "id": 69,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 70,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 71,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 74,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 75,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 76,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 79,
+        "processing_time": 8,
+        "processing_time_ms": 0.005,
+        "success_rate": 0.0
+    },
+    {
+        "id": 82,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 85,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 88,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 89,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 92,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 94,
+        "processing_time": 15,
+        "processing_time_ms": 0.011,
+        "success_rate": 0.0
+    },
+    {
+        "id": 96,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 98,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 101,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 104,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 105,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 108,
+        "processing_time": 9,
+        "processing_time_ms": 0.006,
+        "success_rate": 0.0
+    },
+    {
+        "id": 110,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 111,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 113,
+        "processing_time": 8,
+        "processing_time_ms": 0.005,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 116,
+        "processing_time": 15,
+        "processing_time_ms": 0.011,
+        "success_rate": 0.0
+    },
+    {
+        "id": 117,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 120,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 121,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            43.86,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 124,
+        "processing_time": 17,
+        "processing_time_ms": 0.013,
+        "success_rate": 0.06666666666666667
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 126,
+        "processing_time": 11,
+        "processing_time_ms": 0.008,
+        "success_rate": 0.0
+    },
+    {
+        "id": 128,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 131,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 133,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 134,
+        "processing_time": 7,
+        "processing_time_ms": 0.004,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 136,
+        "processing_time": 13,
+        "processing_time_ms": 0.009,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 138,
+        "processing_time": 18,
+        "processing_time_ms": 0.014,
+        "success_rate": 0.0
+    },
+    {
+        "id": 141,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 143,
+        "processing_time": 10,
+        "processing_time_ms": 0.007,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 145,
+        "processing_time": 16,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 146,
+        "processing_time": 15,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    },
+    {
+        "id": 149,
+        "processing_time": 2,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 151,
+        "processing_time": 9,
+        "processing_time_ms": 0.006,
+        "success_rate": 0.0
+    },
+    {
+        "id": 153,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 154,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 155,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 157,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 158,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 160,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 163,
+        "processing_time": 57,
+        "processing_time_ms": 0.054,
+        "success_rate": 0.0
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 164,
+        "processing_time": 15,
+        "processing_time_ms": 0.012,
+        "success_rate": 0.0
+    },
+    {
+        "id": 167,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 170,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 171,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 172,
+        "processing_time": 5,
+        "processing_time_ms": 0.002,
+        "success_rate": 0.0
+    },
+    {
+        "id": 173,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 175,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 177,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 180,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 182,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 185,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "distances": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+        ],
+        "id": 188,
+        "processing_time": 10,
+        "processing_time_ms": 0.007,
+        "success_rate": 0.0
+    },
+    {
+        "id": 190,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 192,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 194,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 197,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 200,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 203,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 206,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 207,
+        "processing_time": 1,
+        "success": false
+    },
+    {
+        "id": 208,
+        "processing_time": 1,
+        "success": false
+    }
+]
